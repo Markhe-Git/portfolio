@@ -82,6 +82,36 @@ const PORTFOLIO_DATA = {
       techStack: ["HTML5", "CSS3", "JavaScript", "Blog CMS"],
       demoUrl: "",
       repoUrl: "https://kelompokkewarganegaraan1.blogspot.com/" // Ganti dengan link repo GitHub Anda
+    },
+    {
+      id: "proj-4",
+      title: "Blog Pancasila",
+      category: "blog",
+      categoryLabel: "CONTENT & EDUCATION WEB // 2025",
+      status: "SELESAI",
+      statusColor: "var(--pgr-blue)",
+      description:
+        "Sebuah website blog edukatif yang menyajikan artikel, opini, serta materi pembelajaran seputar pendidikan kewarganegaraan, demokrasi, dan isu kebangsaan.",
+      photoUrl: "assets/pancasila.png",
+      photoPlaceholderLabel: "assets/blog-pancasila.png",
+      techStack: ["HTML5", "CSS3", "JavaScript", "Blog CMS"],
+      demoUrl: "",
+      repoUrl: "https://kelpandua.wordpress.com/2026/02/24/p/" // Ganti dengan link repo GitHub Anda
+    },
+    {
+      id: "proj-5",
+      title: "Blog Agama",
+      category: "blog",
+      categoryLabel: "CONTENT & EDUCATION WEB // 2025",
+      status: "SELESAI",
+      statusColor: "var(--pgr-blue)",
+      description:
+        "Sebuah website blog edukatif yang menyajikan artikel, opini, serta materi pembelajaran seputar pendidikan kewarganegaraan, demokrasi, dan isu kebangsaan.",
+      photoUrl: "assets/agama.png",
+      photoPlaceholderLabel: "assets/blog-pancasila.png",
+      techStack: ["HTML5", "CSS3", "JavaScript", "Blog CMS"],
+      demoUrl: "",
+      repoUrl: "https://kelompok2agama.wordpress.com/2025/10/05/proposal-konflik-agama-kelompok-2/" // Ganti dengan link repo GitHub Anda
     }
   ],
 
