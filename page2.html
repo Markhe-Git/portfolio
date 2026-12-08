@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTFOLIO // PROYEK SAYA</title>
+  <link rel="stylesheet" href="global.css">
+  <style>
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="pgr-header">
+    <div class="brand">
+      <span class="brand-square"></span>
+      <h1 id="brand-title">PORTFOLIO // OS</h1>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-btn">DASHBOARD</a>
+      <a href="page2.html" class="nav-btn active">PROYEK</a>
+      <a href="organisasi.html" class="nav-btn">ORGANISASI</a>
+      <a href="kontak.html" class="nav-btn">KONTAK</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title-bar">
+      <h2>ARCHIVE // PROYEK SAYA</h2>
+      <p class="mono">DAFTAR KARYA, APLIKASI WEB, DAN STUDI KASUS PENGEMBANGAN</p>
+    </div>
+
+    <div class="filter-bar" id="filter-bar"></div>
+    <div class="project-list" id="project-list"></div>
+  </main>
+
+  <footer class="pgr-footer mono">
+    <span>PORTFOLIO TERMINAL // ARCHIVE PROYEK</span>
+    <span id="footer-copy">&copy; 2026 NAMA ANDA</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script>
+    function renderProjects(filterCategory = "all") {
+      const listEl = document.getElementById("project-list");
+      const filtered = PORTFOLIO_DATA.projects.filter(
+        p => filterCategory === "all" || p.category === filterCategory
+      );
+
+      listEl.innerHTML = filtered.map(proj => {
+        const thumbHtml = renderPhotoSlot(
+          proj.photoUrl,
+          proj.photoPlaceholderLabel,
+          proj.title,
+          "project-thumb"
+        );
+
+        const techHtml = proj.techStack
+          .map(tech => `<span class="tech-pill">${tech}</span>`)
+          .join("");
+
+        const demoBtn = proj.demoUrl
+          ? `<a href="${proj.demoUrl}" class="action-btn" target="_blank">■ LIVE DEMO</a>`
+          : "";
+        const repoBtn = proj.repoUrl
+          ? `<a href="${proj.repoUrl}" class="action-btn outline" target="_blank">■ KUNJUNGI</a>`
+          : "";
+
+        return `
+          <article class="project-card-horizontal">
+            ${thumbHtml}
+            <div class="project-body">
+              <div>
+                <div class="project-meta">
+                  <span class="project-tag">${proj.categoryLabel}</span>
+                  <span class="mono" style="font-size: 0.8rem; color: ${proj.statusColor}; font-weight: 700;">
+                    STATUS: ${proj.status}
+                  </span>
+                </div>
+                <h3 style="font-family: 'Exo 2', sans-serif; font-size: 1.35rem; margin: 0.5rem 0 0.4rem;">
+                  ${proj.title}
+                </h3>
+                <p style="color: var(--ink-muted); font-size: 0.93rem;">${proj.description}</p>
+              </div>
+
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
+                <div class="tech-stack">${techHtml}</div>
+                <div style="display: flex; gap: 0.5rem;">${demoBtn}${repoBtn}</div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function setupFilters() {
+      const total = PORTFOLIO_DATA.projects.length;
+      const filterBar = document.getElementById("filter-bar");
+      const buttons = [
+        { key: "all", label: `■ SEMUA PROYEK (${total})` },
+        { key: "web", label: "■ WEB APP" },
+        { key: "uiux", label: "■ UI/UX DESIGN" }
+      ];
+
+      filterBar.innerHTML = buttons.map((b, idx) => `
+        <button class="action-btn ${idx === 0 ? "active-filter" : "outline"}" data-filter="${b.key}">
+          ${b.label}
+        </button>
+      `).join("");
+
+      filterBar.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          filterBar.querySelectorAll("button").forEach(b => {
+            b.classList.remove("active-filter");
+            b.classList.add("outline");
+          });
+          btn.classList.add("active-filter");
+          btn.classList.remove("outline");
+          renderProjects(btn.dataset.filter);
+        });
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      setupFilters();
+      renderProjects("all");
+    });
+  </script>
+</body>
+</html>

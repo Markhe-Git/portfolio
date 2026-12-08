@@ -1,0 +1,11 @@
+STRUKTUR FOLDER WEBSITE PORTOFOLIO (JS STATIC DATA - 5 HALAMAN):
+portfolio/
+├── global.css        (Tema Punishing: Gray Raven)
+├── index.html        (01. Dashboard Diri Saya - Tanpa Kontak)
+├── page2.html        (02. Proyek - Horizontal Cards)
+├── organisasi.html   (03. Kegiatan Organisasi & Galeri)
+├── page3.html        (04. Skills)
+├── kontak.html       (05. Kontak & Form Pesan)
+├── js/
+│   └── data.js       (PUSAT DATA STATIS - Edit semua teks, kontak, & foto di sini!)
+└── assets/           (Simpan semua file foto Anda di sini)

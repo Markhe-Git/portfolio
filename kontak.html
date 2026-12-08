@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTFOLIO // KONTAK</title>
+  <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+  <header class="pgr-header">
+    <div class="brand">
+      <span class="brand-square"></span>
+      <h1 id="brand-title">PORTFOLIO // OS</h1>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-btn">DASHBOARD</a>
+      <a href="page2.html" class="nav-btn">PROYEK</a>
+      <a href="organisasi.html" class="nav-btn">ORGANISASI</a>
+      <a href="kontak.html" class="nav-btn active">KONTAK</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title-bar">
+      <h2>COMMS LINK // KONTAK</h2>
+      <p class="mono">SALURAN KOMUNIKASI, MEDIA SOSIAL, DAN KIRIM PESAN LANGSUNG</p>
+    </div>
+
+    <div class="grid-2">
+      <!-- KOLOM KIRI: DAFTAR SALURAN KONTAK DARI data.js -->
+      <section class="panel">
+        <div class="panel-header">
+          <span>SALURAN KOMUNIKASI AKTIF</span>
+          <span class="mono" id="resp-time">ONLINE</span>
+        </div>
+        <p style="font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 1rem;">
+          Tertarik untuk berkolaborasi dalam proyek pengembangan web, desain antarmuka, atau kegiatan komunitas? Hubungi saya melalui salah satu jalur berikut:
+        </p>
+        <div id="contact-channels"></div>
+      </section>
+
+      <!-- KOLOM KANAN: FORM KIRIM PESAN (MAILTO / SALIN PESAN)
+      <section class="panel">
+        <div class="panel-header">
+          <span>TRANSMISI PESAN LANGSUNG</span>
+          <span class="mono">DIRECT MESSAGE</span>
+        </div>
+
+        <form id="contact-form">
+          <div class="form-group">
+            <label class="form-label" for="sender-name">NAMA PENGIRIM</label>
+            <input type="text" id="sender-name" class="form-control" placeholder="Masukkan nama Anda" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="sender-subject">SUBJEK PESAN</label>
+            <input type="text" id="sender-subject" class="form-control" placeholder="Contoh: Tawaran Kolaborasi Proyek Web" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="sender-message">ISI PESAN</label>
+            <textarea id="sender-message" class="form-control" rows="4" placeholder="Tuliskan detail pesan Anda di sini..." required></textarea>
+          </div>
+
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <button type="submit" class="action-btn">■ KIRIM VIA EMAIL</button>
+            <button type="button" class="action-btn outline" id="copy-email-btn">■ SALIN ALAMAT EMAIL</button>
+          </div>
+
+          <div class="form-feedback mono" id="form-feedback"></div>
+        </form>
+      </section> -->
+    </div>
+  </main>
+
+  <footer class="pgr-footer mono">
+    <span>PORTFOLIO TERMINAL // COMMS LINK</span>
+    <span id="footer-copy">&copy; 2026 NAMA ANDA</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const { contact } = PORTFOLIO_DATA;
+      document.getElementById("resp-time").textContent = `RESPON: ${contact.responseTime}`;
+
+      const channelsEl = document.getElementById("contact-channels");
+      channelsEl.innerHTML = contact.channels.map(ch => `
+        <div class="contact-channel ${ch.accent || 'blue'}">
+          <div>
+            <div class="mono" style="font-size: 0.74rem; color: var(--ink-muted); font-weight: 700;">
+              ${ch.platform}
+            </div>
+            <strong style="font-size: 0.96rem;">${ch.handle}</strong>
+          </div>
+          <a href="${ch.url}" class="action-btn outline" target="_blank">■ ${ch.actionLabel}</a>
+        </div>
+      `).join("");
+
+      const feedbackEl = document.getElementById("form-feedback");
+
+      // document.getElementById("contact-form").addEventListener("submit", (e) => {
+      //   e.preventDefault();
+      //   const name = document.getElementById("sender-name").value.trim();
+      //   const subject = document.getElementById("sender-subject").value.trim();
+      //   const message = document.getElementById("sender-message").value.trim();
+
+      //   const mailtoLink = `mailto:${contact.primaryEmail}?subject=${encodeURIComponent(subject + " - dari " + name)}&body=${encodeURIComponent(message)}`;
+      //   feedbackEl.textContent = `[TRANSMISSION READY] Membuka aplikasi email menuju ${contact.primaryEmail}...`;
+      //   feedbackEl.classList.add("show");
+      //   window.location.href = mailtoLink;
+      // });
+
+      // document.getElementById("copy-email-btn").addEventListener("click", () => {
+      //   navigator.clipboard.writeText(contact.primaryEmail).then(() => {
+      //     feedbackEl.textContent = `[COPIED] Alamat email "${contact.primaryEmail}" berhasil disalin ke clipboard.`;
+      //     feedbackEl.classList.add("show");
+      //   });
+      // });
+    });
+  </script>
+</body>
+</html>
