@@ -19,11 +19,11 @@ const PORTFOLIO_DATA = {
     photoUrl: "assets/foto-profil.jpg",
     photoPlaceholderLabel: "assets/foto-profil.jpg",
     location: "Jakarta, ID",
-    education: "S1 Informatika",
+    education: "S1 IT Undergrad",
     status: "Mahasiswa Aktif",
     copyrightName: "Marsekal Markhe Rondonuwu",
     bioPrimary:
-      "Halo, saya Marsekal Markhe Rondonuwu, 18 tahun, seorang mahasiswa Informatika yang fokus dan bersemangat untuk berkontribusi dalam proyek-proyek pemrograman. ",
+      "Halo, saya Marsekal Markhe Rondonuwu, 18 tahun, seorang mahasiswa Informatika dari Pradita University yang fokus dan bersemangat untuk berkontribusi dalam proyek-proyek pemrograman. ",
     bioSecondary:
       "Saya terbiasa mengerjakan proyek mulai dari perancangan UI/UX, pengembangan front-end, hingga integrasi sistem back-end, serta aktif berkolaborasi dalam berbagai kegiatan organisasi kampus.",
     highlight: {
@@ -31,7 +31,7 @@ const PORTFOLIO_DATA = {
       title: "Developer — KawalUangKita (Pemantau Data APBD)",
       description:
         "Mengembangkan website transparansi publik untuk memantau data pengeluaran APBD yang dapat diakses oleh masyarakat dan pemerintah.",
-      photoUrl: "",
+      photoUrl: "assets/kawaluangkita.png",
       photoPlaceholderLabel: "assets/banner-aktivitas.jpg"
     }
   },
@@ -43,7 +43,7 @@ const PORTFOLIO_DATA = {
       title: "KawalUangKita",
       category: "web",
       categoryLabel: "PUBLIC DATA WEB // DEVELOPER",
-      status: "SELESAI",
+      status: "DALAM PROSES",
       statusColor: "var(--pgr-blue)",
       description:
         "Sebuah website untuk memantau data pengeluaran APBD negara yang ditujukan bagi masyarakat dan pemerintah guna mendorong transparansi anggaran.",
@@ -94,8 +94,8 @@ const PORTFOLIO_DATA = {
       period: "2025 — SEKARANG",
       description:
         "Berperan aktif dalam riset teknologi, pengembangan solusi digital internal organisasi, serta mendukung inovasi program kerja di lingkungan Himpunan Mahasiswa Informatika.",
-      photoUrl: "",
-      photoPlaceholderLabel: "assets/org-1.jpg",
+      photoUrl: "assets/himtika.JPG",
+      photoPlaceholderLabel: "assets/himtika.jpg",
       highlights: ["Research & Development", "Software Development", "HIMTIKA"]
     },
     {
@@ -105,19 +105,19 @@ const PORTFOLIO_DATA = {
       period: "2025",
       description:
         "Menyusun konsep rangkaian kegiatan Malam Keakraban (Makrab) mahasiswa Program Studi IT Angkatan 2025, mengatur rundown acara, serta memastikan kelancaran interaksi antar peserta.",
-      photoUrl: "",
-      photoPlaceholderLabel: "assets/org-2.jpg",
+      photoUrl: "assets/makrab.JPG",
+      photoPlaceholderLabel: "assets/makrab.jpg",
       highlights: ["Manajemen Acara", "Rundown & Teknis", "Kerja Sama Tim"]
     },
     {
-      name: "PKKMB 2025",
+      name: "PKKMB IT 2025",
       role: "PANITIA ACARA",
       roleColor: "var(--pgr-yellow)",
       period: "2025",
       description:
         "Terlibat dalam perencanaan dan pelaksanaan Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) 2025, mengoordinasikan alur kegiatan dan kedisiplinan waktu selama acara berlangsung.",
-      photoUrl: "",
-      photoPlaceholderLabel: "assets/org-3.jpg",
+      photoUrl: "assets/pkkmb.JPG",
+      photoPlaceholderLabel: "assets/pkkmb.jpg",
       highlights: ["Event Execution", "Koordinasi Lapangan", "Public Relations"]
     },
     {
@@ -127,7 +127,7 @@ const PORTFOLIO_DATA = {
       period: "2025",
       description:
         "Mengatur tata tertib persidangan, alur penyampaian visi-misi calon Ketua dan Wakil Ketua HIMTIKA, serta mendukung kelancaran forum pengambilan keputusan tertinggi organisasi.",
-      photoUrl: "",
+      photoUrl: "assets/mubes.JPG",
       photoPlaceholderLabel: "assets/org-4.jpg",
       highlights: ["Manajemen Forum", "Tata Tertib Sidang", "HIMTIKA"]
     }
@@ -160,20 +160,20 @@ const PORTFOLIO_DATA = {
 
   // 5. DATA KONTAK (kontak.html)
   contact: {
-    primaryEmail: "nama@email.com",
+    primaryEmail: "marsekal.markhe@student.pradita.ac.id",
     responseTime: "< 24 JAM KERJA",
     channels: [
       {
         platform: "EMAIL UTAMA",
-        handle: "nama@email.com",
-        url: "mailto:nama@email.com",
+        handle: "marsekal.markhe@student.pradita.ac.id",
+        url: "mailto:marsekal.markhe@student.pradita.ac.id",
         accent: "blue",
         actionLabel: "KIRIM EMAIL"
       },
       {
         platform: "GITHUB",
-        handle: "github.com/username-anda",
-        url: "https://github.com/username-anda",
+        handle: "github.com/Markhe-Git",
+        url: "https://github.com/Markhe-Git",
         accent: "yellow",
         actionLabel: "BUKA GITHUB"
       },
@@ -184,13 +184,6 @@ const PORTFOLIO_DATA = {
         accent: "blue",
         actionLabel: "TERHUBUNG"
       },
-      {
-        platform: "INSTAGRAM",
-        handle: "@username.anda",
-        url: "https://instagram.com",
-        accent: "red",
-        actionLabel: "KUNJUNGI"
-      }
     ]
   }
 };
