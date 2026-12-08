@@ -105,7 +105,7 @@ const PORTFOLIO_DATA = {
       period: "2025",
       description:
         "Menyusun konsep rangkaian kegiatan Malam Keakraban (Makrab) mahasiswa Program Studi IT Angkatan 2025, mengatur rundown acara, serta memastikan kelancaran interaksi antar peserta.",
-      photoUrl: "assets/makrab.JPG",
+      photoUrl: "assets/makrab.jpg",
       photoPlaceholderLabel: "assets/makrab.jpg",
       highlights: ["Manajemen Acara", "Rundown & Teknis", "Kerja Sama Tim"]
     },
