@@ -66,7 +66,7 @@ const PORTFOLIO_DATA = {
       photoPlaceholderLabel: "assets/pintika.png",
       techStack: ["Web Application", "Inventory System", "CRUD", "HIMTIKA"],
       demoUrl: "",
-      repoUrl: "https://github.com/Markhe-Git/pintika.git" // Ganti dengan link repo GitHub Anda
+      repoUrl: "https://pintika.vercel.app/t" // Ganti dengan link repo GitHub Anda
     },
     {
       id: "proj-3",
