@@ -51,7 +51,7 @@ const PORTFOLIO_DATA = {
       photoPlaceholderLabel: "assets/kawaluangkita.png",
       techStack: ["Web Development", "Frontend", "Backend", "Database"],
       demoUrl: "", // Isi dengan link live demo jika ada, atau biarkan "" jika tidak ada
-      repoUrl: "https://github.com/Markhe-Git/kawaluangkita.git" // Ganti dengan link repo GitHub Anda
+      repoUrl: "https://kawaluangkita.vercel.app" // Ganti dengan link repo GitHub Anda
     },
     {
       id: "proj-2",
