@@ -180,7 +180,7 @@ const PORTFOLIO_DATA = {
       {
         platform: "LINKEDIN",
         handle: "linkedin.com/in/nama-anda",
-        url: "https://linkedin.com",
+        url: "https://www.linkedin.com/in/mark-rondonuwu-90a056447/",
         accent: "blue",
         actionLabel: "TERHUBUNG"
       },
