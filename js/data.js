@@ -209,7 +209,7 @@ const PORTFOLIO_DATA = {
       },
       {
         platform: "LINKEDIN",
-        handle: "linkedin.com/in/nama-anda",
+        handle: "linkedin.com/in/mark-rondonuwu-90a056447/",
         url: "https://www.linkedin.com/in/mark-rondonuwu-90a056447/",
         accent: "blue",
         actionLabel: "TERHUBUNG"
