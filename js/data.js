@@ -100,7 +100,7 @@ const PORTFOLIO_DATA = {
     },
     {
       name: "Makrab Prodi IT Angkatan 2025",
-      role: "PANITIA ACARA",
+      role: "Keamanan & Konsumsi",
       roleColor: "var(--pgr-yellow)",
       period: "2025",
       description:
@@ -111,7 +111,7 @@ const PORTFOLIO_DATA = {
     },
     {
       name: "PKKMB IT 2025",
-      role: "PANITIA ACARA",
+      role: "Speaker 3 & Timekeeper",
       roleColor: "var(--pgr-yellow)",
       period: "2025",
       description:
@@ -122,7 +122,7 @@ const PORTFOLIO_DATA = {
     },
     {
       name: "Musyawarah Besar (Mubes) Ketua/Wakil Ketua HIMTIKA",
-      role: "PANITIA ACARA",
+      role: "Registrasi",
       roleColor: "var(--pgr-red)",
       period: "2025",
       description:
