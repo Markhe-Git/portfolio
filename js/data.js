@@ -71,7 +71,7 @@ const PORTFOLIO_DATA = {
     {
       id: "proj-3",
       title: "Blog Kewarganegaraan",
-      category: "web",
+      category: "blog",
       categoryLabel: "CONTENT & EDUCATION WEB // 2025",
       status: "SELESAI",
       statusColor: "var(--pgr-blue)",
